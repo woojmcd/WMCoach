@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21155882896",
+  "name": "Morning Run",
+  "type": "Run",
+  "start_local": "2026-11-28T10:48:21",
+  "local_date": "2026-11-28",
+  "duration_s": 858,
+  "elapsed_s": 895,
+  "distance_km": 2.82,
+  "elevation_m": 40,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": 22,
+  "kcal": 203,
+  "location": "Schuylkill Township, Pennsylvania",
+  "source": "strava"
+}

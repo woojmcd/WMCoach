@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-11-27",
+  "local_date": "2026-11-28",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-11-27T17:09:39.239Z",
+  "generated_utc": "2026-11-28T17:08:38.877Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,341 +11,20 @@
     "travel": null
   },
   "day": {
-    "dow": 5,
-    "name": "Pull B",
-    "rest_day": false
+    "dow": 6,
+    "name": "Open: cardio / social",
+    "rest_day": true
   },
   "program_week": 2,
   "deload": {
     "active": false,
     "reason": null
   },
-  "exercises": [
-    {
-      "slot_id": "fri-single-arm-cable-pulldowns",
-      "movement": "single-arm-cable-pulldowns",
-      "name": "Single Arm Cable Pulldowns",
-      "load": 62.5,
-      "change": "hold",
-      "calibration": false,
-      "reason": "Below 10 twice at 62.5: hold",
-      "sets": [
-        {
-          "kind": "work",
-          "load": 62.5,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": 10,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 62.5,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": 10,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 62.5,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": 11,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-single-arm-db-rows",
-      "movement": "single-arm-db-rows",
-      "name": "Single Arm DB Rows",
-      "load": 75,
-      "change": "up",
-      "calibration": false,
-      "reason": "All sets hit 10: +5 lb, back to 8",
-      "sets": [
-        {
-          "kind": "work",
-          "load": 75,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": 8,
-          "rir": [
-            1,
-            2
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 75,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": 8,
-          "rir": [
-            1,
-            2
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 75,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": 8,
-          "rir": [
-            1,
-            2
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-chest-supported-wide-grip-rows",
-      "movement": "chest-supported-wide-grip-rows",
-      "name": "Chest-Supported Wide-Grip Rows",
-      "load": null,
-      "change": null,
-      "calibration": true,
-      "reason": "Calibration: pick a weight for 10–12 reps at RIR 0–1",
-      "sets": [
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-single-cable-lateral-raise",
-      "movement": "single-cable-lateral-raise",
-      "name": "Single Cable Lateral Raise",
-      "load": null,
-      "change": null,
-      "calibration": true,
-      "reason": "Calibration: pick a weight for 12–15 reps at RIR 0–1",
-      "sets": [
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-incline-db-curls",
-      "movement": "incline-db-curls",
-      "name": "Incline DB Curls",
-      "load": null,
-      "change": null,
-      "calibration": true,
-      "reason": "Calibration: pick a weight for 8–10 reps at RIR 0",
-      "sets": [
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": null,
-          "rir": [
-            0,
-            0
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": null,
-          "rir": [
-            0,
-            0
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 8,
-          "reps_max": 10,
-          "aim": null,
-          "rir": [
-            0,
-            0
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-cable-woodchops",
-      "movement": "cable-woodchops",
-      "name": "Cable Woodchops (high to low)",
-      "load": null,
-      "change": null,
-      "calibration": true,
-      "reason": "Calibration: pick a weight for 10–12 reps at RIR 0–1",
-      "sets": [
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": null,
-          "rir": [
-            0,
-            1
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "fri-kb-suitcase-carry",
-      "movement": "kb-suitcase-carry",
-      "name": "KB Suitcase Carry",
-      "load": null,
-      "change": null,
-      "calibration": true,
-      "reason": "Calibration: pick a weight for 30–40 m",
-      "sets": [
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 30,
-          "reps_max": 40,
-          "aim": null,
-          "rir": null,
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 30,
-          "reps_max": 40,
-          "aim": null,
-          "rir": null,
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": null,
-          "reps_min": 30,
-          "reps_max": 40,
-          "aim": null,
-          "rir": null,
-          "seconds": null
-        }
-      ]
-    }
-  ],
+  "exercises": [],
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -401,12 +80,12 @@
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-11-26",
-    "label": "Thu 26 Nov",
+    "date": "2026-11-27",
+    "label": "Fri 27 Nov",
     "tone": "bad",
-    "headline": "Push B wasn’t logged. Also: food wasn’t logged; no weigh-in.",
+    "headline": "Pull B wasn’t logged. Also: food wasn’t logged; no weigh-in.",
     "focus": "Log every set today as you go: the next targets come only from the logbook.",
-    "today": "Pull B: up on Single Arm DB Rows 75 lb × 8; 5 to calibrate (log the weight you use). Cardio: 25 min stairs at 126–156 bpm (make-up).",
+    "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
     "points": [
       {
         "key": "recovery",
@@ -418,13 +97,13 @@
         "key": "weight",
         "tone": "warn",
         "title": "Weight",
-        "text": "No weigh-in (2 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
+        "text": "No weigh-in (1 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
       },
       {
         "key": "training",
         "tone": "bad",
         "title": "Training",
-        "text": "Push B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
+        "text": "Pull B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
       },
       {
         "key": "cardio",
