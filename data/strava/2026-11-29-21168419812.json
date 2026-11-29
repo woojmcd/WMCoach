@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21168419812",
+  "name": "Morning Yoga",
+  "type": "Yoga",
+  "start_local": "2026-11-29T10:29:53",
+  "local_date": "2026-11-29",
+  "duration_s": 3848,
+  "elapsed_s": 3848,
+  "distance_km": 0,
+  "elevation_m": 0,
+  "avg_hr": 98,
+  "max_hr": 130,
+  "hr_zones_s": null,
+  "relative_effort": 9,
+  "kcal": 307,
+  "location": null,
+  "source": "strava"
+}

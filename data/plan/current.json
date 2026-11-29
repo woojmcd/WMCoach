@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "id": "2026-11-22",
-  "week_start": "2026-11-22",
-  "week_end": "2026-11-28",
+  "id": "2026-11-29",
+  "week_start": "2026-11-29",
+  "week_end": "2026-12-05",
   "mode": "bulk",
   "plan": {
     "structure": "single",
@@ -150,14 +150,14 @@
       "F": 51.7,
       "kcal": 2215
     },
-    "id": "BULK-2026-11-22",
+    "id": "BULK-2026-11-29",
     "phase": "Bulk",
-    "start": "2026-11-22",
+    "start": "2026-11-29",
     "based_on": "CUT26-V4",
     "carb_steps": -1
   },
   "source": "routine",
-  "based_on": "2026-11-15",
+  "based_on": "2026-11-22",
   "changes": {
     "structure": null,
     "items": [],
@@ -170,28 +170,18 @@
   },
   "decision": {
     "change": 0,
-    "stoppedAt": null,
-    "reason": "rate on target (+0.12 %BW/wk), adherence 100 %",
+    "stoppedAt": "adherence",
+    "reason": "adherence 25 % (under 90 %)",
     "checks": [
       {
         "key": "adherence",
-        "ok": true,
-        "text": "adherence 100 %"
-      },
-      {
-        "key": "data",
-        "ok": true,
-        "text": "5 weigh-ins"
-      },
-      {
-        "key": "rate",
-        "ok": true,
-        "text": "rate on target (+0.12 %BW/wk)"
+        "ok": false,
+        "text": "adherence 25 % (under 90 %)"
       }
     ]
   },
   "notes": [],
-  "reason": "No macro change: rate on target (+0.12 %BW/wk), adherence 100 %.",
+  "reason": "No macro change: adherence 25 % (under 90 %).",
   "cardio": {
     "schema_version": 1,
     "mode": "bulk",
@@ -207,8 +197,8 @@
     "reason": "Bulk: two easy sessions a week for heart health, recovery and appetite. Their calories count in your expenditure, so the food covers them and you keep gaining.",
     "change": null
   },
-  "generated_utc": "2026-11-21T17:08:26.436Z",
-  "generated_local_date": "2026-11-21",
-  "created_utc": "2026-11-21T17:08:26.436Z",
-  "updated_utc": "2026-11-22T17:08:51.245Z"
+  "generated_utc": "2026-11-28T17:08:38.877Z",
+  "generated_local_date": "2026-11-28",
+  "created_utc": "2026-11-28T17:08:38.877Z",
+  "updated_utc": "2026-11-29T17:08:12.221Z"
 }

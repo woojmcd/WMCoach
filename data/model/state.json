@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-11-28",
+  "last_daily_run_local_date": "2026-11-29",
   "last_weekly_run_week": "2026-11-29",
   "readiness_history": [
-    {
-      "local_date": "2026-11-08",
-      "status": "green"
-    },
     {
       "local_date": "2026-11-09",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-11-28",
       "status": "green"
+    },
+    {
+      "local_date": "2026-11-29",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-11-28",
-  "last_daily_run_utc": "2026-11-28T17:08:38.877Z",
+  "health_missing_on": "2026-11-29",
+  "last_daily_run_utc": "2026-11-29T17:08:12.221Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,7 +274,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-11-28"
+    "updated_local_date": "2026-11-29"
   },
   "weekly_history": [
     {
@@ -351,7 +351,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-11-28",
+    "local_date": "2026-11-29",
     "sig": null
   },
   "health_reruns": {
@@ -385,7 +385,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-11-28"
+    "updated_local_date": "2026-11-29"
   },
   "notified": {
     "checkin": "2026-11-24"
