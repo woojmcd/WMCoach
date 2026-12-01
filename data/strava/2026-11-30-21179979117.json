@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21179979117",
+  "name": "Afternoon Run",
+  "type": "Run",
+  "start_local": "2026-11-30T13:31:11",
+  "local_date": "2026-11-30",
+  "duration_s": 1265,
+  "elapsed_s": 1271,
+  "distance_km": 4.24,
+  "elevation_m": 67,
+  "avg_hr": 168,
+  "max_hr": 182,
+  "hr_zones_s": null,
+  "relative_effort": 52,
+  "kcal": 325,
+  "location": "Schuylkill Township, Pennsylvania",
+  "source": "strava"
+}
