@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "key": "settings",
-  "updated_utc": "2026-12-01T17:50:41.238Z",
+  "updated_utc": "2026-12-02T15:51:11.121Z",
   "value": {
     "tz_mode": "auto",
     "tz_manual": null,
-    "tz_current": "America/Chicago",
+    "tz_current": "America/Los_Angeles",
     "tz_history": [
       {
         "tz": "America/Los_Angeles",
@@ -14,6 +14,10 @@
       {
         "tz": "America/Chicago",
         "from_utc": "2026-12-01T17:50:41.237Z"
+      },
+      {
+        "tz": "America/Los_Angeles",
+        "from_utc": "2026-12-02T15:51:11.121Z"
       }
     ],
     "home_tz": "America/Los_Angeles",
@@ -29,7 +33,7 @@
     "carb_cycling": false,
     "lifted_less_since_may": true,
     "created_utc": "2026-10-09T16:19:36.712Z",
-    "updated_utc": "2026-12-01T17:50:41.237Z",
+    "updated_utc": "2026-12-02T15:51:11.121Z",
     "travel_mode": false
   }
 }
