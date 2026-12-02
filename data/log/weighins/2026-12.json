@@ -1,0 +1,17 @@
+{
+  "schema_version": 4,
+  "store": "weighins",
+  "partition": "2026-12",
+  "records": [
+    {
+      "id": "w-80bf311c-3118-4c8f-ac92-9ff701f14724",
+      "local_date": "2026-12-02",
+      "utc": "2026-12-02T15:51:19.698Z",
+      "tz": "America/Los_Angeles",
+      "weight_lb": 182.6,
+      "source": "app",
+      "backdated": false,
+      "updated_utc": "2026-12-02T15:51:19.698Z"
+    }
+  ]
+}
