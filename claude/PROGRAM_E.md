@@ -13,7 +13,7 @@
 
 ## The 4 non-negotiable mechanical rules (revised for the actual hernia threshold)
 1. **Exhale through the hard part: no Valsalva, no belt.** The set ends the moment the waistband or groin pinch shows up. Don't push through it.
-2. **Load ceiling on spinal loading.** Symptoms start around 315 on squats and deadlifts, so barbell squats are capped at **~225 lb** total load at the top, **6+ reps, 3 reps in reserve (RIR 3)**, and are secondary work only. No maxes, no grinding, ever. Every other heavy lift is chest-supported, back-padded or hand-supported.
+2. **Load ceiling on spinal loading.** Symptoms start around 315 on barbell squats and deadlifts, so barbell squats are capped at **~225 lb** total load at the top, **6+ reps, 3 reps in reserve (RIR 3)**, and are secondary work only. No maxes, no grinding, ever. Every other heavy lift is chest-supported, back-padded or hand-supported.
 3. **Ribs down, pelvis neutral.** No rep finishes in a low-back arch. Ab flexion means curling the spine toward the pelvis while exhaling. Hanging work means curling the pelvis up, never swinging.
 4. **Pull beats push.** Scapular pulling sets are about 2× pressing sets. Every upper day opens with a rotator or lower-trap primer. No loaded end-range stretch on the pecs or lats.
 
@@ -63,7 +63,7 @@ Keep hard or long runs at least 48 h after this session. Easy runs are fine.
 | # | Lift (alt) | Sets × reps | Rest / tempo | Targets | Mechanical justification |
 |---|---|---|---|---|---|
 | 1 | Machine Adductors | 3 × 12–15 | 90 s · 2-0-1-1 | Adductors | Inner-thigh mass. Same slot as Program C's Wed Machine Adductors, so its history (160 × 17) carries over. Adductors attach beside the inguinal canal: lower with control, no bouncing, stop at any groin pinch |
-| 2 | Close-Stance Chain Squat, knees over toes (heel-elevated KB goblet squat) | 3 × 8–10, **≤225 lb at the top, RIR 3** | 120 s · 3-0-1-0 | Quads (outer quad bias) | Your outer-quad lift, kept under the ceiling. Chains lighten the bottom, where the brace is hardest. Exhale on the way up |
+| 2 | Close-Stance Chain Squat (belt squat: load hangs from a hip belt), knees over toes (heel-elevated KB goblet squat) | 3 × 8–10, **≤315 lb, RIR 3** (raised from 225 on 2026-12-02: 270 with no symptoms; belt high on the hips, never across the hip crease) | 120 s · 3-0-1-0 | Quads (outer quad bias) | Your outer-quad lift, kept under the ceiling. Chains lighten the bottom, where the brace is hardest. Exhale on the way up |
 | 3 | Leg Press, feet low and narrow (single-leg press) | 3 × 10–12 | 90–120 s · 3-1-1-0 · RIR 1–2 | Quads (outer quad) | Main lift. Low, narrow feet mean deep knee bend and outer-quad emphasis. Back pad, no spinal load. If the waistband pinch shows up, switch to single-leg |
 | 4 | Leg Extension, last set rest-pause (+2 mini-sets) | 3 × 12–15 | 90 s · 2-0-1-1 | Quads | Failure with no spine or IAP cost. Rest-pause adds volume to make up for one leg day a week |
 | 5 | Seated Ham Curl (lying curl) | 2 × 8–10 + 1 × 12–15 lighter | 90 s · 3-0-1-1 | Hamstrings | Hamstrings without a hinge, worked in the stretch. Running already loads the posterior chain |
@@ -109,14 +109,14 @@ Keep hard or long runs at least 48 h after this session. Easy runs are fine.
 
 **Equipment preferences:** no Smith machine (DB or machine subs throughout); single cable stations are easy to get, but two side-by-side stacks are not, so no exercise needs a paired cable setup (machine flies; single-arm cable variants as alternates).
 
-**Main lifts for app progression:** Mon low-incline DB press, Tue chest-supported row, Wed leg press, Thu machine chest press, Fri single-arm DB row. The chain squat progresses in reps and tempo only once it reaches the 225 lb ceiling.
+**Main lifts for app progression:** Mon low-incline DB press, Tue chest-supported row, Wed leg press, Thu machine chest press, Fri single-arm DB row. The chain squat progresses in reps and tempo only once it reaches the 315 lb ceiling.
 
 ## Daily posture micro-dose (not a lift day)
 Two to three times a day: 15 band pull-aparts and 10 wall slides. Cue "ribs down, chest tall, shoulder blades in back pockets" at every doorway. If the trap soreness from standing isn't easing after 6–8 weeks, get a physical therapist to assess it.
 
 ## How the app runs it (0.9.0)
 - Lifts kept from Program C on the same day keep their names (e.g. "Reverse Cable Curls", "Seated Hamstring Curls", "Single Arm DB Rows"), so their history and targets carry over; the cue says how Program E does them. New lifts start with a calibration set.
-- The chain squat never gets a target above 225 lb; once there, the coach asks for a slower lowering and a pause instead of load.
+- The chain squat (hip-belt load) never gets a target above 315 lb (225 until 2026-12-02); once there, the coach asks for a slower lowering and a pause instead of load.
 - The carry is logged in metres (30–40 m each side).
 - The Log tab shows each day's focus and a "Program E rules" sheet (the four rules and the stop rule).
 - The travel workout swaps every machine, cable and barbell lift for a dumbbell or bodyweight one, and keeps the banned list above.

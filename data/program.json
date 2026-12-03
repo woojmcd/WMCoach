@@ -677,7 +677,7 @@
             3
           ],
           "rest_s": 120,
-          "cue": "Knees over toes. No more than 225 lb at the top, 3 reps in reserve: never ground out. Exhale through the hard part: no breath-hold, no belt. Stop the set at any waistband or groin pinch. 3-0-1-0.",
+          "cue": "Belt squat with chains: the load hangs from a hip belt, so the spine isn't loaded. Belt high on the hips (around the top of the pelvis), never low across the hip crease or groin. Knees over toes. Ceiling 315 lb (raised from 225 on 2026-12-02 after 270 with no symptoms), 3 reps in reserve: never ground out. Exhale through the hard part: no breath-hold, no lifting belt. Stop the set at any waistband or groin pinch. 3-0-1-0.",
           "equipment": "barbell",
           "load_kind": "external",
           "increment_lb": 10,
@@ -686,7 +686,7 @@
           "alternates": [
             "Heel-Elevated KB Goblet Squat"
           ],
-          "max_load_lb": 225
+          "max_load_lb": 315
         },
         {
           "id": "wed-leg-press",

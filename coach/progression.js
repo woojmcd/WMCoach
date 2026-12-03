@@ -221,7 +221,7 @@ export function targetFor(ex, history, ctx = {}) {
     return build(null, null, { calibration: true, reason: `Calibration: pick ${what} for ${min === max ? min : `${min}–${max}`} ${ex.scheme.unit || 'reps'}${rirText}${cap}` });
   }
 
-  // a load ceiling (Program E's chain squat, 225 lb): never targeted above it
+  // a load ceiling (Program E's chain squat, 315 lb): never targeted above it
   const cap = ex.max_load_lb || null;
   const load = cap ? Math.min(mainLoad(ws), cap) : mainLoad(ws);
   const aimsUp = Array(nWork).fill(min);
