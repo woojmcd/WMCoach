@@ -62,12 +62,12 @@ Keep hard or long runs at least 48 h after this session. Easy runs are fine.
 
 | # | Lift (alt) | Sets × reps | Rest / tempo | Targets | Mechanical justification |
 |---|---|---|---|---|---|
-| 1 | Machine Adductors | 3 × 12–15 | 90 s · 2-0-1-1 | Adductors | Inner-thigh mass. Same slot as Program C's Wed Machine Adductors, so its history (160 × 17) carries over. Adductors attach beside the inguinal canal: lower with control, no bouncing, stop at any groin pinch |
+| 1 | Machine Adductors | 4 × 12–15, last set rest-pause (to failure, 15 s, max reps, twice) | 90 s · 2-0-1-1 | Adductors | Inner-thigh mass. Same slot as Program C's Wed Machine Adductors, so its history (160 × 17) carries over. Adductors attach beside the inguinal canal: lower with control, no bouncing, stop at any groin pinch |
 | 2 | Close-Stance Chain Squat (belt squat: load hangs from a hip belt), knees over toes (heel-elevated KB goblet squat) | 3 × 8–10, **≤315 lb, RIR 3** (raised from 225 on 2026-12-02: 270 with no symptoms; belt high on the hips, never across the hip crease) | 120 s · 3-0-1-0 | Quads (outer quad bias) | Your outer-quad lift, kept under the ceiling. Chains lighten the bottom, where the brace is hardest. Exhale on the way up |
 | 3 | Leg Press, feet low and narrow (single-leg press) | 3 × 10–12 | 90–120 s · 3-1-1-0 · RIR 1–2 | Quads (outer quad) | Main lift. Low, narrow feet mean deep knee bend and outer-quad emphasis. Back pad, no spinal load. If the waistband pinch shows up, switch to single-leg |
 | 4 | Leg Extension, last set rest-pause (+2 mini-sets) | 3 × 12–15 | 90 s · 2-0-1-1 | Quads | Failure with no spine or IAP cost. Rest-pause adds volume to make up for one leg day a week |
 | 5 | Seated Ham Curl (lying curl) | 2 × 8–10 + 1 × 12–15 lighter | 90 s · 3-0-1-1 | Hamstrings | Hamstrings without a hinge, worked in the stretch. Running already loads the posterior chain |
-| 6 | Superset: Standing Cable Hip Adduction → Heavy Cable Crunch | 4 rounds: 12–15/side → 8–12 | 15 s / 90 s | Adductors; abs | Second adductor exercise, then abs trained like any other muscle: full spinal curl, forceful exhale, add load over time |
+| 6 | Heavy Cable Crunch | 4 × 8–12 | 90 s | Abs | Abs trained like any other muscle: full spinal curl, forceful exhale, add load over time. (Standing cable hip adduction dropped 2026-12-02: Walter disliked it; the Wed machine adductors went to 4 sets with a rest-pause finish.) |
 
 ### Thu: Push B, side delts + traps (~58 min)
 | # | Lift (alt) | Sets × reps | Rest / tempo | Targets | Mechanical justification |
@@ -100,7 +100,7 @@ Keep hard or long runs at least 48 h after this session. Easy runs are fine.
 | Chest | 11 | |
 | Triceps / biceps | 6 rounds each | Supersets |
 | Quads | 9 | Up from 5 in Program C, still 1 day |
-| Adductors | 10 | Mon + Wed (abduction dropped 2026-11-16) |
+| Adductors | 7 + rest-pause | Mon 3 + Wed 4 on the machine (abduction dropped 2026-11-16; cable adduction dropped 2026-12-02) |
 | Hamstrings | 3 | Running covers the posterior chain |
 | Abs | ~13 loaded + carries | Mon, Tue, Wed, Fri. Progressed by load (see below) |
 | Calves | 0 | By design |

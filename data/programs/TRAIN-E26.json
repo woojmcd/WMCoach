@@ -428,7 +428,7 @@
       "exercises": [
         {
           "name": "Machine Adductors",
-          "sets": 3,
+          "sets": 4,
           "type": "range",
           "scheme": {
             "kind": "range",
@@ -442,7 +442,7 @@
           "rest_s": 90,
           "equipment": "machine",
           "muscle": "adductors",
-          "cue": "Inner-thigh mass for the 3D thigh. Same machine and slot as Program C, so your history carries over. 2-0-1-1. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up.",
+          "cue": "Inner-thigh mass for the 3D thigh. Same machine and slot as Program C, so your history carries over. 2-0-1-1. Last set rest-pause: to failure, rest 15 s, max reps, twice. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up.",
           "alternates": [
             "Standing Cable Hip Adduction"
           ]
@@ -542,29 +542,6 @@
           "cue": "3-0-1-1."
         },
         {
-          "name": "Standing Cable Hip Adduction",
-          "sets": 4,
-          "type": "range",
-          "scheme": {
-            "kind": "range",
-            "min": 12,
-            "max": 15,
-            "per_side": true
-          },
-          "rir": [
-            0,
-            1
-          ],
-          "rest_s": 15,
-          "equipment": "cable",
-          "muscle": "adductors",
-          "group": "Wed-A",
-          "alternates": [
-            "Machine Adductors"
-          ],
-          "cue": "Ankle strap, sweep the working leg across the body. 4 rounds with the crunch. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up."
-        },
-        {
           "name": "Heavy Cable Crunches",
           "sets": 4,
           "type": "range",
@@ -580,7 +557,6 @@
           "rest_s": 90,
           "equipment": "cable",
           "muscle": "abs",
-          "group": "Wed-A",
           "cue": "Heavy ab day: add load at 12. Full spinal curl, forceful exhale."
         }
       ]
