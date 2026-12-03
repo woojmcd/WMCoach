@@ -1,0 +1,635 @@
+{
+  "schema_version": 4,
+  "store": "sessions",
+  "partition": "2026-12",
+  "records": [
+    {
+      "id": "sess-3f4a6456-d854-44a0-9cae-e6db2e1fd4ba",
+      "local_date": "2026-12-02",
+      "tz": "America/Los_Angeles",
+      "utc": "2026-12-03T00:11:05.551Z",
+      "started_utc": "2026-12-03T00:11:05.551Z",
+      "finished_utc": "2026-12-03T01:00:06.190Z",
+      "status": "finished",
+      "day_dow": 3,
+      "day_name": "Legs and abs",
+      "program_id": "TRAIN-E26",
+      "week": 3,
+      "deload": false,
+      "exercises": [
+        {
+          "slot_id": "wed-machine-adductors",
+          "movement": "machine-adductors",
+          "name": "Machine Adductors",
+          "swapped_from": null,
+          "label": null,
+          "group": null,
+          "type": "range",
+          "reason": "Aim +1 rep where below 15",
+          "change": "hold",
+          "delta_lb": 0,
+          "calibration": false,
+          "last": "160 × 15, 15, 14",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": 160,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 15,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 160,
+              "reps": 14,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:22:28.486Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 160,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 15,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 160,
+              "reps": 13,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:26:07.746Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 160,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 15,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 160,
+              "reps": 14,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:30:45.009Z"
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-close-stance-chain-squat",
+          "movement": "close-stance-chain-squat",
+          "name": "Close-Stance Chain Squat",
+          "swapped_from": null,
+          "label": null,
+          "group": null,
+          "type": "range",
+          "reason": "At the 225 lb ceiling: progress with a slower lowering (4 s) and a pause, never more load",
+          "change": "hold",
+          "delta_lb": 0,
+          "calibration": false,
+          "last": "180 × 15 · 225 × 14, 14",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": 225,
+                "reps_min": 8,
+                "reps_max": 10,
+                "aim": 10,
+                "rir": [
+                  3,
+                  3
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 225,
+              "reps": 15,
+              "rir": 4,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:11:05.550Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 225,
+                "reps_min": 8,
+                "reps_max": 10,
+                "aim": 10,
+                "rir": [
+                  3,
+                  3
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 270,
+              "reps": 14,
+              "rir": 3,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:15:02.181Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 225,
+                "reps_min": 8,
+                "reps_max": 10,
+                "aim": 10,
+                "rir": [
+                  3,
+                  3
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 270,
+              "reps": 13,
+              "rir": 2,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:20:30.872Z"
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-leg-press",
+          "movement": "leg-press",
+          "name": "Leg Press (feet low, narrow)",
+          "swapped_from": null,
+          "label": null,
+          "group": null,
+          "type": "range",
+          "reason": "All sets hit 12: +5 lb, back to 10",
+          "change": "up",
+          "delta_lb": 5,
+          "calibration": false,
+          "last": "180 × 14 · 225 × 13, 13",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": 230,
+                "reps_min": 10,
+                "reps_max": 12,
+                "aim": 10,
+                "rir": [
+                  1,
+                  2
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 225,
+              "reps": 14,
+              "rir": 2,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:33:18.314Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 230,
+                "reps_min": 10,
+                "reps_max": 12,
+                "aim": 10,
+                "rir": [
+                  1,
+                  2
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 225,
+              "reps": 14,
+              "rir": 2,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:36:36.357Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 230,
+                "reps_min": 10,
+                "reps_max": 12,
+                "aim": 10,
+                "rir": [
+                  1,
+                  2
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 225,
+              "reps": 15,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:39:54.056Z"
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-leg-extensions",
+          "movement": "leg-extensions",
+          "name": "Leg Extensions",
+          "swapped_from": null,
+          "label": null,
+          "group": null,
+          "type": "range",
+          "reason": "Aim +1 rep where below 15",
+          "change": "hold",
+          "delta_lb": 0,
+          "calibration": false,
+          "last": "130 × 13, 12, 11",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": 130,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 14,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 130,
+              "reps": 14,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 130,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 13,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 130,
+              "reps": 13,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 130,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": 12,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 130,
+              "reps": 12,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-seated-hamstring-curls",
+          "movement": "seated-hamstring-curls",
+          "name": "Seated Hamstring Curls",
+          "swapped_from": null,
+          "label": null,
+          "group": null,
+          "type": "top_backoff",
+          "reason": "All sets hit 10: +5 lb, back to 8",
+          "change": "up",
+          "delta_lb": 5,
+          "calibration": false,
+          "last": "115 × 11, 10 · backoff 115 × 9",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "top",
+              "target": {
+                "load": 120,
+                "reps_min": 8,
+                "reps_max": 10,
+                "aim": 8,
+                "rir": [
+                  1,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 120,
+              "reps": 13,
+              "rir": 2,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:43:09.242Z"
+            },
+            {
+              "kind": "top",
+              "target": {
+                "load": 120,
+                "reps_min": 8,
+                "reps_max": 10,
+                "aim": 8,
+                "rir": [
+                  1,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 120,
+              "reps": 11,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:45:25.823Z"
+            },
+            {
+              "kind": "backoff",
+              "target": {
+                "load": 85,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": null,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 85,
+              "reps": 13,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:48:54.232Z"
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-standing-cable-hip-adduction",
+          "movement": "standing-cable-hip-adduction",
+          "name": "Standing Cable Hip Adduction",
+          "swapped_from": null,
+          "label": "A1",
+          "group": "Wed-A",
+          "type": "range",
+          "reason": "Calibration: pick a weight for 12–15 reps at RIR 0–1",
+          "change": null,
+          "delta_lb": 0,
+          "calibration": true,
+          "last": null,
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": null,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": null,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": null,
+              "reps": 12,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": null,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": null,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": null,
+              "reps": 12,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": null,
+                "reps_min": 12,
+                "reps_max": 15,
+                "aim": null,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": null,
+              "reps": 12,
+              "rir": 1,
+              "seconds": null,
+              "done": false,
+              "skipped": false,
+              "utc": null
+            }
+          ]
+        },
+        {
+          "slot_id": "wed-heavy-cable-crunches",
+          "movement": "heavy-cable-crunches",
+          "name": "Heavy Cable Crunches",
+          "swapped_from": null,
+          "label": "A2",
+          "group": "Wed-A",
+          "type": "range",
+          "reason": "Aim +1 rep where below 12",
+          "change": "hold",
+          "delta_lb": 0,
+          "calibration": false,
+          "last": "65 × 12 · 72.5 × 12, 11",
+          "skipped": false,
+          "note": null,
+          "sets": [
+            {
+              "kind": "work",
+              "target": {
+                "load": 72.5,
+                "reps_min": 8,
+                "reps_max": 12,
+                "aim": 12,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 72.5,
+              "reps": 13,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:52:25.431Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 72.5,
+                "reps_min": 8,
+                "reps_max": 12,
+                "aim": 12,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 72.5,
+              "reps": 11,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:54:57.145Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 72.5,
+                "reps_min": 8,
+                "reps_max": 12,
+                "aim": 12,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 72.5,
+              "reps": 9,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:57:07.870Z"
+            },
+            {
+              "kind": "work",
+              "target": {
+                "load": 72.5,
+                "reps_min": 8,
+                "reps_max": 12,
+                "aim": 12,
+                "rir": [
+                  0,
+                  1
+                ],
+                "seconds": null,
+                "amrap": false
+              },
+              "load": 72.5,
+              "reps": 8,
+              "rir": 1,
+              "seconds": null,
+              "done": true,
+              "skipped": false,
+              "utc": "2026-12-03T00:59:58.960Z"
+            }
+          ]
+        }
+      ],
+      "note": null,
+      "updated_utc": "2026-12-03T01:00:06.190Z"
+    }
+  ]
+}
