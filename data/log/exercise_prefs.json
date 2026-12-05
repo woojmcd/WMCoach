@@ -15,6 +15,12 @@
       "updated_utc": "2026-10-17T18:19:21.822Z"
     },
     {
+      "id": "fri-chest-supported-wide-grip-rows",
+      "increment_lb": 5,
+      "alternates": [],
+      "updated_utc": "2026-12-05T22:00:50.327Z"
+    },
+    {
       "id": "fri-hammer-rope-curls",
       "increment_lb": 2.5,
       "alternates": [],
@@ -43,6 +49,12 @@
       "increment_lb": null,
       "alternates": [],
       "updated_utc": "2026-10-17T18:40:15.686Z"
+    },
+    {
+      "id": "fri-single-cable-lateral-raise",
+      "increment_lb": 2.5,
+      "alternates": [],
+      "updated_utc": "2026-12-05T22:05:31.175Z"
     },
     {
       "id": "mon-cable-ab-crunches",
