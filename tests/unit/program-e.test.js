@@ -54,18 +54,21 @@ test('supersets: same-weight partners point at their lead; leads rest 15 s', () 
   assert.deepEqual(['mon-hanging-knee-raises', 'mon-machine-adductors'].map((id) => byId[id].label), ['C1', 'C2']);
 });
 
-test('chain squat: never targeted above 225 lb; at the ceiling it progresses in tempo, not load', () => {
+test('chain squat (hip-belt load): never targeted above 315 lb; at the ceiling it progresses in tempo, not load', () => {
+  // ceiling raised 225 → 315 on 2026-12-02: the load hangs from a hip belt (no spinal load); 270 logged with no symptoms
   const sq = byId['wed-close-stance-chain-squat'];
-  assert.deepEqual([sq.max_load_lb, sq.rir, sq.increment_lb], [225, [3, 3], 10]);
-  const hist = (load) => [{ local_date: '2026-11-18', deload: false, sets: [1, 2, 3].map(() => ({ kind: 'work', load, reps: 10, rir: 3, done: true })) }];
-  const near = targetFor(sq, hist(220), { mode: 'bulk' });
-  assert.deepEqual([near.load, near.change], [225, 'up'], '220 → the ceiling, not 230');
-  const at = targetFor(sq, hist(225), { mode: 'bulk' });
-  assert.deepEqual([at.load, at.change], [225, 'hold']);
-  assert.match(at.reason, /225 lb ceiling: progress with a slower lowering/);
-  const over = targetFor(sq, hist(245), { mode: 'bulk' });
-  assert.ok(over.load <= 225, 'a logged load above the ceiling is never targeted again');
-  assert.match(targetFor(sq, [], { mode: 'bulk' }).reason, /no more than 225 lb/);
+  assert.deepEqual([sq.max_load_lb, sq.rir, sq.increment_lb], [315, [3, 3], 10]);
+  const hist = (load) => [{ local_date: '2026-12-02', deload: false, sets: [1, 2, 3].map(() => ({ kind: 'work', load, reps: 10, rir: 3, done: true })) }];
+  const up = targetFor(sq, hist(270), { mode: 'bulk' });
+  assert.deepEqual([up.load, up.change], [280, 'up'], '270 for 3 × 10 @ RIR 3 → 280');
+  const near = targetFor(sq, hist(310), { mode: 'bulk' });
+  assert.deepEqual([near.load, near.change], [315, 'up'], '310 → the ceiling, not 320');
+  const at = targetFor(sq, hist(315), { mode: 'bulk' });
+  assert.deepEqual([at.load, at.change], [315, 'hold']);
+  assert.match(at.reason, /315 lb ceiling: progress with a slower lowering/);
+  const over = targetFor(sq, hist(335), { mode: 'bulk' });
+  assert.ok(over.load <= 315, 'a logged load above the ceiling is never targeted again');
+  assert.match(targetFor(sq, [], { mode: 'bulk' }).reason, /no more than 315 lb/);
 });
 
 test('carries are logged in metres', () => {

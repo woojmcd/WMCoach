@@ -35,7 +35,6 @@ export const TRAVEL = {
   'wed-leg-press': { name: 'Bulgarian Split Squats (DB)', alternates: ['DB Reverse Lunges'], ...DB },
   'wed-leg-extensions': { name: 'Sissy Squats', alternates: ['Heel-Elevated Goblet Squats'] },
   'wed-seated-hamstring-curls': { name: 'Slider Leg Curls', alternates: ['Swiss Ball Leg Curls'] },
-  'wed-standing-cable-hip-adduction': { name: 'Banded Hip Adduction', alternates: ['Side-Lying Hip Adduction'] },
   'wed-heavy-cable-crunches': { name: 'Weighted Crunches (DB)', alternates: ['Bench Reverse Crunch'], ...DB },
   // Push B
   'thu-rope-face-pulls': { name: 'Prone Reverse DB Flyes', alternates: ['Band Pull-Aparts'], ...DB, cue: 'Primer: chest on an incline bench, light, 2 s squeeze.' },

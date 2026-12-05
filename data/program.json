@@ -633,20 +633,20 @@
           "order": 1,
           "group": null,
           "label": null,
-          "sets": 3,
+          "sets": 4,
           "type": "range",
           "scheme": {
             "kind": "range",
             "min": 12,
             "max": 15
           },
-          "prescription": "3 × 12–15",
+          "prescription": "4 × 12–15",
           "rir": [
             0,
             1
           ],
           "rest_s": 90,
-          "cue": "Inner-thigh mass for the 3D thigh. Same machine and slot as Program C, so your history carries over. 2-0-1-1. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up.",
+          "cue": "Inner-thigh mass for the 3D thigh. Same machine and slot as Program C, so your history carries over. 2-0-1-1. Last set rest-pause: to failure, rest 15 s, max reps, twice. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up.",
           "equipment": "machine",
           "load_kind": "external",
           "increment_lb": 10,
@@ -677,7 +677,7 @@
             3
           ],
           "rest_s": 120,
-          "cue": "Knees over toes. No more than 225 lb at the top, 3 reps in reserve: never ground out. Exhale through the hard part: no breath-hold, no belt. Stop the set at any waistband or groin pinch. 3-0-1-0.",
+          "cue": "Belt squat with chains: the load hangs from a hip belt, so the spine isn't loaded. Belt high on the hips (around the top of the pelvis), never low across the hip crease or groin. Knees over toes. Ceiling 315 lb (raised from 225 on 2026-12-02 after 270 with no symptoms), 3 reps in reserve: never ground out. Exhale through the hard part: no breath-hold, no lifting belt. Stop the set at any waistband or groin pinch. 3-0-1-0.",
           "equipment": "barbell",
           "load_kind": "external",
           "increment_lb": 10,
@@ -686,7 +686,7 @@
           "alternates": [
             "Heel-Elevated KB Goblet Squat"
           ],
-          "max_load_lb": 225
+          "max_load_lb": 315
         },
         {
           "id": "wed-leg-press",
@@ -791,45 +791,13 @@
           ]
         },
         {
-          "id": "wed-standing-cable-hip-adduction",
-          "movement": "standing-cable-hip-adduction",
-          "name": "Standing Cable Hip Adduction",
-          "source_name": "Standing Cable Hip Adduction",
-          "order": 6,
-          "group": "Wed-A",
-          "label": "A1",
-          "sets": 3,
-          "type": "range",
-          "scheme": {
-            "kind": "range",
-            "min": 12,
-            "max": 15,
-            "per_side": true
-          },
-          "prescription": "3 × 12–15 each side",
-          "rir": [
-            0,
-            1
-          ],
-          "rest_s": 15,
-          "cue": "Ankle strap, sweep the working leg across the body. 3 rounds with the crunch; its 4th set is done alone. Adductors attach beside the inguinal canal: lower with control, no bouncing out of the stretch; stop the set if the groin pinch shows up.",
-          "equipment": "cable",
-          "load_kind": "external",
-          "increment_lb": 5,
-          "muscle": "adductors",
-          "main_lift": false,
-          "alternates": [
-            "Machine Adductors"
-          ]
-        },
-        {
           "id": "wed-heavy-cable-crunches",
           "movement": "heavy-cable-crunches",
           "name": "Heavy Cable Crunches",
           "source_name": "Heavy Cable Crunches",
-          "order": 7,
-          "group": "Wed-A",
-          "label": "A2",
+          "order": 6,
+          "group": null,
+          "label": null,
           "sets": 4,
           "type": "range",
           "scheme": {
