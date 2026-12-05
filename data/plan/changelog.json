@@ -134,6 +134,21 @@
       "stopped_at": "adherence",
       "cardio": "2 × 25 min stairs (Tue, Thu)",
       "cardio_changed": false
+    },
+    {
+      "week_start": "2026-12-06",
+      "local_date": "2026-12-05",
+      "generated_utc": "2026-12-05T17:08:38.417Z",
+      "mode": "bulk",
+      "changed": false,
+      "kcal_from": 2215,
+      "kcal_to": 2215,
+      "delta": 0,
+      "what": "",
+      "reason": "No macro change: adherence 67 % (under 90 %).",
+      "stopped_at": "adherence",
+      "cardio": "2 × 25 min stairs (Tue, Thu)",
+      "cardio_changed": false
     }
   ]
 }

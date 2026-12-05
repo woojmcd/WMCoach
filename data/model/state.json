@@ -86,26 +86,26 @@
   },
   "trend": {
     "half_life_days": 7,
-    "last_local_date": "2026-12-03",
-    "last_weight_lb": 179.8,
-    "trend_lb": 181.3,
-    "rate_14d_pct_bw_wk": null
+    "last_local_date": "2026-12-05",
+    "last_weight_lb": 180.4,
+    "trend_lb": 181.2,
+    "rate_14d_pct_bw_wk": 0.46
   },
   "tdee": {
     "method": "blend",
-    "local_date": "2026-11-28",
-    "trend_lb": 179.9,
-    "prior_kcal": 2447,
-    "observed_kcal": 2190,
-    "weight_on_observed": 0.53,
-    "estimate_kcal": 2310,
-    "base_kcal": 2375,
-    "cardio_kcal": 73,
-    "weighins_in_window": 16,
-    "days_learned": 24,
-    "rate_lb_wk": 0.43,
+    "local_date": "2026-12-05",
+    "trend_lb": 181.2,
+    "prior_kcal": 2462,
+    "observed_kcal": 2112,
+    "weight_on_observed": 0.5,
+    "estimate_kcal": 2287,
+    "base_kcal": 2391,
+    "cardio_kcal": 71,
+    "weighins_in_window": 15,
+    "days_learned": 22,
+    "rate_lb_wk": 0.56,
     "clamped": false,
-    "updated_local_date": "2026-11-28"
+    "updated_local_date": "2026-12-05"
   },
   "phase_history": [
     {
@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-12-04",
-  "last_weekly_run_week": "2026-11-29",
+  "last_daily_run_local_date": "2026-12-05",
+  "last_weekly_run_week": "2026-12-06",
   "readiness_history": [
-    {
-      "local_date": "2026-11-14",
-      "status": "green"
-    },
     {
       "local_date": "2026-11-15",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-12-04",
       "status": "green"
+    },
+    {
+      "local_date": "2026-12-05",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-12-04",
-  "last_daily_run_utc": "2026-12-04T17:09:09.950Z",
+  "health_missing_on": "2026-12-05",
+  "last_daily_run_utc": "2026-12-05T17:08:38.417Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,9 +274,18 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-04"
+    "updated_local_date": "2026-12-05"
   },
   "weekly_history": [
+    {
+      "week_start": "2026-12-06",
+      "local_date": "2026-12-05",
+      "rate_pct": 0.46,
+      "change": 0,
+      "kcal": 2215,
+      "cardio_min": 50,
+      "stopped_at": "adherence"
+    },
     {
       "week_start": "2026-11-29",
       "local_date": "2026-11-28",
@@ -351,7 +360,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-12-04",
+    "local_date": "2026-12-05",
     "sig": null
   },
   "health_reruns": {
@@ -385,7 +394,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-04"
+    "updated_local_date": "2026-12-05"
   },
   "notified": {
     "checkin": "2026-12-01"
