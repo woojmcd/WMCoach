@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21243375757",
+  "name": "Afternoon Weight Training",
+  "type": "WeightTraining",
+  "start_local": "2026-12-05T13:29:41",
+  "local_date": "2026-12-05",
+  "duration_s": 5484,
+  "elapsed_s": 5484,
+  "distance_km": 0,
+  "elevation_m": 0,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": 13,
+  "kcal": 469,
+  "location": null,
+  "source": "strava"
+}

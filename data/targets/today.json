@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-05",
+  "local_date": "2026-12-06",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-05T17:08:38.417Z",
+  "generated_utc": "2026-12-06T17:08:41.948Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,7 +11,7 @@
     "travel": null
   },
   "day": {
-    "dow": 6,
+    "dow": 7,
     "name": "Open: cardio / social",
     "rest_day": true
   },
@@ -24,7 +24,7 @@
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -90,11 +90,11 @@
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-04",
-    "label": "Fri 4 Dec",
-    "tone": "bad",
-    "headline": "Pull B wasn’t logged. Also: the prescribed cardio was missed. Good: on plan, weighed in.",
-    "focus": "Log every set today as you go: the next targets come only from the logbook.",
+    "date": "2026-12-05",
+    "label": "Sat 5 Dec",
+    "tone": "warn",
+    "headline": "The prescribed cardio was missed. Good: on plan, weighed in.",
+    "focus": "Get today’s 25 min in after lifting.",
     "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
     "points": [
       {
@@ -107,13 +107,13 @@
         "key": "weight",
         "tone": "good",
         "title": "Weight",
-        "text": "180.4 lb. Trend 181.3 lb. 3 of the last 7 days: keep going daily."
+        "text": "180.4 lb. Trend 181.2 lb. 4 of the last 7 days: keep going daily."
       },
       {
         "key": "training",
-        "tone": "bad",
+        "tone": "good",
         "title": "Training",
-        "text": "Pull B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
+        "text": "Pull B: 18 of 21 sets logged. 4 baselines set (first time logged): next time they get real targets. 3 sets not logged: those can’t drive the next targets."
       },
       {
         "key": "cardio",
