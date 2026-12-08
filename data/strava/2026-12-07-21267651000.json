@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21267651000",
+  "name": "Afternoon Run",
+  "type": "Run",
+  "start_local": "2026-12-07T16:11:43",
+  "local_date": "2026-12-07",
+  "duration_s": 2734,
+  "elapsed_s": 2911,
+  "distance_km": 8.65,
+  "elevation_m": 13,
+  "avg_hr": 159,
+  "max_hr": 173,
+  "hr_zones_s": null,
+  "relative_effort": 78,
+  "kcal": 657,
+  "location": "San Diego, California",
+  "source": "strava"
+}
