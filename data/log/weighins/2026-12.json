@@ -52,6 +52,16 @@
       "source": "app",
       "backdated": false,
       "updated_utc": "2026-12-08T01:44:45.466Z"
+    },
+    {
+      "id": "w-429d93fb-25c6-47e0-868a-f894719f30d5",
+      "local_date": "2026-12-08",
+      "utc": "2026-12-09T03:58:52.626Z",
+      "tz": "America/Los_Angeles",
+      "weight_lb": 180.6,
+      "source": "app",
+      "backdated": false,
+      "updated_utc": "2026-12-09T03:58:52.626Z"
     }
   ]
 }
