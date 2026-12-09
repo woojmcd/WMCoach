@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21281448839",
+  "name": "Evening Weight Training",
+  "type": "WeightTraining",
+  "start_local": "2026-12-08T18:53:20",
+  "local_date": "2026-12-08",
+  "duration_s": 4012,
+  "elapsed_s": 4012,
+  "distance_km": 0,
+  "elevation_m": 0,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": 8,
+  "kcal": 296,
+  "location": null,
+  "source": "strava"
+}

@@ -86,8 +86,8 @@
   },
   "trend": {
     "half_life_days": 7,
-    "last_local_date": "2026-12-07",
-    "last_weight_lb": 180.4,
+    "last_local_date": "2026-12-08",
+    "last_weight_lb": 180.6,
     "trend_lb": 181,
     "rate_14d_pct_bw_wk": null
   },
@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-12-08",
+  "last_daily_run_local_date": "2026-12-09",
   "last_weekly_run_week": "2026-12-06",
   "readiness_history": [
-    {
-      "local_date": "2026-11-18",
-      "status": "green"
-    },
     {
       "local_date": "2026-11-19",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-12-08",
       "status": "green"
+    },
+    {
+      "local_date": "2026-12-09",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-12-08",
-  "last_daily_run_utc": "2026-12-08T17:08:15.325Z",
+  "health_missing_on": "2026-12-09",
+  "last_daily_run_utc": "2026-12-09T15:00:40.615Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,7 +274,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-08"
+    "updated_local_date": "2026-12-09"
   },
   "weekly_history": [
     {
@@ -360,7 +360,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-12-08",
+    "local_date": "2026-12-09",
     "sig": null
   },
   "health_reruns": {
@@ -394,7 +394,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-08"
+    "updated_local_date": "2026-12-09"
   },
   "notified": {
     "checkin": "2026-12-08"
