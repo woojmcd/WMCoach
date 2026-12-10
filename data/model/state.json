@@ -86,10 +86,10 @@
   },
   "trend": {
     "half_life_days": 7,
-    "last_local_date": "2026-12-08",
-    "last_weight_lb": 180.6,
-    "trend_lb": 181,
-    "rate_14d_pct_bw_wk": null
+    "last_local_date": "2026-12-10",
+    "last_weight_lb": 180.8,
+    "trend_lb": 180.9,
+    "rate_14d_pct_bw_wk": -0.27
   },
   "tdee": {
     "method": "blend",
@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-12-09",
+  "last_daily_run_local_date": "2026-12-10",
   "last_weekly_run_week": "2026-12-06",
   "readiness_history": [
-    {
-      "local_date": "2026-11-19",
-      "status": "green"
-    },
     {
       "local_date": "2026-11-20",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-12-09",
       "status": "green"
+    },
+    {
+      "local_date": "2026-12-10",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-12-09",
-  "last_daily_run_utc": "2026-12-09T15:00:40.615Z",
+  "health_missing_on": "2026-12-10",
+  "last_daily_run_utc": "2026-12-10T18:14:33.793Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,7 +274,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-09"
+    "updated_local_date": "2026-12-10"
   },
   "weekly_history": [
     {
@@ -360,7 +360,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-12-09",
+    "local_date": "2026-12-10",
     "sig": null
   },
   "health_reruns": {
@@ -371,30 +371,30 @@
     "zones": [
       {
         "min": 0,
-        "max": 2.757
+        "max": 2.763
       },
       {
-        "min": 2.757,
-        "max": 3.204
+        "min": 2.763,
+        "max": 3.21
       },
       {
-        "min": 3.204,
-        "max": 3.568
+        "min": 3.21,
+        "max": 3.576
       },
       {
-        "min": 3.568,
-        "max": 3.812
+        "min": 3.576,
+        "max": 3.82
       },
       {
-        "min": 3.812,
-        "max": 4.055
+        "min": 3.82,
+        "max": 4.063
       },
       {
-        "min": 4.055,
+        "min": 4.063,
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-09"
+    "updated_local_date": "2026-12-10"
   },
   "notified": {
     "checkin": "2026-12-08"

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21290434695",
+  "name": "Best Butt Ever",
+  "type": "WeightTraining",
+  "start_local": "2026-12-09T12:01:34",
+  "local_date": "2026-12-09",
+  "duration_s": 4061,
+  "elapsed_s": 4061,
+  "distance_km": 0,
+  "elevation_m": 0,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": 13,
+  "kcal": 454,
+  "location": null,
+  "source": "strava"
+}
