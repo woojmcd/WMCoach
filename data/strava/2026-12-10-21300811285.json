@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21300811285",
+  "name": "Morning Walk",
+  "type": "Walk",
+  "start_local": "2026-12-10T10:22:58",
+  "local_date": "2026-12-10",
+  "duration_s": 3613,
+  "elapsed_s": 4252,
+  "distance_km": 4.89,
+  "elevation_m": 31,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": null,
+  "kcal": 463,
+  "location": "San Diego, California",
+  "source": "strava"
+}
