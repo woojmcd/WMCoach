@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-12",
+  "local_date": "2026-12-13",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-12T17:09:09.830Z",
+  "generated_utc": "2026-12-13T17:09:09.037Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,7 +11,7 @@
     "travel": null
   },
   "day": {
-    "dow": 6,
+    "dow": 7,
     "name": "Open: cardio / social",
     "rest_day": true
   },
@@ -24,7 +24,7 @@
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -90,11 +90,11 @@
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-11",
-    "label": "Fri 11 Dec",
-    "tone": "bad",
-    "headline": "Pull B wasn’t logged. Also: the prescribed cardio was missed. Good: on plan, weighed in.",
-    "focus": "Log every set today as you go: the next targets come only from the logbook.",
+    "date": "2026-12-12",
+    "label": "Sat 12 Dec",
+    "tone": "warn",
+    "headline": "Food wasn’t logged. Also: no weigh-in; the prescribed cardio was missed.",
+    "focus": "Eat the plan and tap “On plan” before bed.",
     "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
     "points": [
       {
@@ -105,15 +105,9 @@
       },
       {
         "key": "weight",
-        "tone": "good",
+        "tone": "warn",
         "title": "Weight",
-        "text": "181.2 lb. Trend 180.9 lb (−0.3 lb in a week)."
-      },
-      {
-        "key": "training",
-        "tone": "bad",
-        "title": "Training",
-        "text": "Pull B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
+        "text": "No weigh-in (5 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
       },
       {
         "key": "cardio",
@@ -123,9 +117,9 @@
       },
       {
         "key": "food",
-        "tone": "good",
+        "tone": "warn",
         "title": "Food",
-        "text": "On plan (2,215 kcal)."
+        "text": "Not logged. Tap “On plan” on the Body tab every day; without it the coach can’t tell a plan that isn’t working from a plan that wasn’t followed."
       }
     ],
     "pace": {
