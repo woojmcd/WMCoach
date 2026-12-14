@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-13",
+  "local_date": "2026-12-14",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-13T17:09:09.037Z",
+  "generated_utc": "2026-12-14T17:09:08.875Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,20 +11,491 @@
     "travel": null
   },
   "day": {
-    "dow": 7,
-    "name": "Open: cardio / social",
-    "rest_day": true
+    "dow": 1,
+    "name": "Push A",
+    "rest_day": false
   },
-  "program_week": 4,
+  "program_week": 5,
   "deload": {
     "active": false,
     "reason": null
   },
-  "exercises": [],
+  "exercises": [
+    {
+      "slot_id": "mon-rope-face-pulls",
+      "movement": "rope-face-pulls",
+      "name": "Rope Face Pulls",
+      "load": 55,
+      "change": "up",
+      "calibration": false,
+      "reason": "All sets hit 15: +2.5 lb, back to 15",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 55,
+          "reps_min": 15,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 55,
+          "reps_min": 15,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-single-cable-lateral-raise",
+      "movement": "single-cable-lateral-raise",
+      "name": "Single Cable Lateral Raise",
+      "load": 12.5,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Aim +1 rep where below 15",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 12.5,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 12.5,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 12.5,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 12.5,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-low-incline-db-press",
+      "movement": "low-incline-db-press",
+      "name": "Low-Incline DB Press",
+      "load": 70,
+      "change": "up",
+      "calibration": false,
+      "reason": "All sets hit 10: +5 lb, back to 8",
+      "sets": [
+        {
+          "kind": "top",
+          "load": 70,
+          "reps_min": 8,
+          "reps_max": 10,
+          "aim": 8,
+          "rir": [
+            1,
+            2
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "top",
+          "load": 70,
+          "reps_min": 8,
+          "reps_max": 10,
+          "aim": 8,
+          "rir": [
+            1,
+            2
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "backoff",
+          "load": 50,
+          "reps_min": 12,
+          "reps_max": 12,
+          "aim": null,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-pec-deck-flyes",
+      "movement": "pec-deck-flyes",
+      "name": "Pec Deck Flyes",
+      "load": 130,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Below 12 twice at 130: hold",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 130,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 13,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 130,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 12,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 130,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 12,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-seated-lateral-db-raises",
+      "movement": "seated-lateral-db-raises",
+      "name": "Seated Lateral DB Raises",
+      "load": 27.5,
+      "change": "up",
+      "calibration": false,
+      "reason": "All sets hit 10: +2.5 lb, back to 10",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 27.5,
+          "reps_min": 10,
+          "reps_max": 10,
+          "aim": 10,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 27.5,
+          "reps_min": 10,
+          "reps_max": 10,
+          "aim": 10,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 27.5,
+          "reps_min": 10,
+          "reps_max": 10,
+          "aim": 10,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-standing-lateral-db-raises",
+      "movement": "standing-lateral-db-raises",
+      "name": "Standing Lateral DB Raises",
+      "load": 27.5,
+      "change": null,
+      "calibration": false,
+      "reason": "Same weight as the first exercise; beat 25 reps",
+      "sets": [
+        {
+          "kind": "amrap",
+          "load": 27.5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 8,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 27.5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 9,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 27.5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 8,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-rope-pushdowns",
+      "movement": "rope-pushdowns",
+      "name": "Rope Pushdowns",
+      "load": 50,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Aim +1 rep where below 12",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 50,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 12,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 50,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 12,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 50,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-straight-bar-pushdowns",
+      "movement": "straight-bar-pushdowns",
+      "name": "Straight-Bar Pushdowns",
+      "load": 50,
+      "change": null,
+      "calibration": false,
+      "reason": "Same weight as the first exercise; beat 26 reps",
+      "sets": [
+        {
+          "kind": "amrap",
+          "load": 50,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 11,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 50,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 8,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 50,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": 7,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-hanging-knee-raises",
+      "movement": "hanging-knee-raises",
+      "name": "Hanging Knee Raises",
+      "load": 5,
+      "change": "up",
+      "calibration": false,
+      "reason": "Every set 15+: add 5 lb (belt or plate)",
+      "sets": [
+        {
+          "kind": "amrap",
+          "load": 5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": null,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": null,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": 5,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": null,
+          "rir": [
+            0,
+            0
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "mon-machine-adductors",
+      "movement": "machine-adductors",
+      "name": "Machine Adductors",
+      "load": 160,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Aim +1 rep where below 20",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 160,
+          "reps_min": 15,
+          "reps_max": 20,
+          "aim": 18,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 160,
+          "reps_min": 15,
+          "reps_max": 20,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 160,
+          "reps_min": 15,
+          "reps_max": 20,
+          "aim": 15,
+          "rir": [
+            0,
+            1
+          ],
+          "seconds": null
+        }
+      ]
+    }
+  ],
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -40,23 +511,7 @@
       "reason": "Bulk: two easy sessions a week for heart health, recovery and appetite. Their calories count in your expenditure, so the food covers them and you keep gaining.",
       "change": null
     },
-    "today": {
-      "minutes": 25,
-      "makeup": true,
-      "note": "Make-up: 1 session behind this week.",
-      "kind": "stairs",
-      "zone": 2,
-      "hr": {
-        "lo": 126,
-        "hi": 156,
-        "source": "strava"
-      },
-      "kcal": 190,
-      "optional": false,
-      "status": "todo",
-      "done_min": 0,
-      "done": []
-    },
+    "today": null,
     "extra": null,
     "hr": {
       "lo": 126,
@@ -65,37 +520,27 @@
     },
     "weight_lb": 180.9,
     "week": {
-      "from": "2026-12-07",
-      "to": "2026-12-13",
+      "from": "2026-12-14",
+      "to": "2026-12-20",
       "target_sessions": 2,
       "target_min": 50,
-      "done_sessions": 1,
-      "done_min": 46,
+      "done_sessions": 0,
+      "done_min": 0,
       "days": [
         2,
         4
       ],
-      "items": [
-        {
-          "local_date": "2026-12-07",
-          "minutes": 46,
-          "type": "Run",
-          "name": "Afternoon Run",
-          "avg_hr": 159,
-          "source": "strava",
-          "id": "21267651000"
-        }
-      ]
+      "items": []
     }
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-12",
-    "label": "Sat 12 Dec",
+    "date": "2026-12-13",
+    "label": "Sun 13 Dec",
     "tone": "warn",
     "headline": "Food wasn’t logged. Also: no weigh-in; the prescribed cardio was missed.",
     "focus": "Eat the plan and tap “On plan” before bed.",
-    "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
+    "today": "Push A: up on Rope Face Pulls 55 lb × 15, Low-Incline DB Press 70 lb × 8 +2 more.",
     "points": [
       {
         "key": "recovery",
@@ -113,7 +558,7 @@
         "key": "cardio",
         "tone": "warn",
         "title": "Cardio",
-        "text": "Prescribed 25 min easy stairs: not done. Week so far: 1 of 2 sessions. It moves to the next free day. 3-mile pace today: steady, 7:50–8:10/mi (about 24:00). Readiness not in yet. Baseline 8:00/mi from your last 5 3-mile runs."
+        "text": "Prescribed 25 min easy stairs: not done. Week so far: 1 of 2 sessions. The week ended 1 session short. 3-mile pace today: steady, 7:50–8:10/mi (about 24:00). Readiness not in yet. Baseline 8:00/mi from your last 5 3-mile runs."
       },
       {
         "key": "food",
