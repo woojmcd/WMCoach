@@ -101,6 +101,15 @@
       "status": "yes",
       "kcal": null,
       "updated_utc": "2026-12-11T15:55:10.388Z"
+    },
+    {
+      "id": "plan-298287d1-4823-4bfe-bdc0-58a3f16dcaa6",
+      "local_date": "2026-12-14",
+      "utc": "2026-12-14T22:20:14.517Z",
+      "tz": "America/Los_Angeles",
+      "status": "partial",
+      "kcal": null,
+      "updated_utc": "2026-12-14T22:20:14.517Z"
     }
   ]
 }
