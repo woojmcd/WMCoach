@@ -89,7 +89,7 @@
     "last_local_date": "2026-12-11",
     "last_weight_lb": 181.2,
     "trend_lb": 180.9,
-    "rate_14d_pct_bw_wk": -0.18
+    "rate_14d_pct_bw_wk": null
   },
   "tdee": {
     "method": "blend",
@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-12-17",
+  "last_daily_run_local_date": "2026-12-18",
   "last_weekly_run_week": "2026-12-13",
   "readiness_history": [
-    {
-      "local_date": "2026-11-27",
-      "status": "green"
-    },
     {
       "local_date": "2026-11-28",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-12-17",
       "status": "green"
+    },
+    {
+      "local_date": "2026-12-18",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-12-17",
-  "last_daily_run_utc": "2026-12-17T17:09:19.311Z",
+  "health_missing_on": "2026-12-18",
+  "last_daily_run_utc": "2026-12-18T17:09:11.850Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,7 +274,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-17"
+    "updated_local_date": "2026-12-18"
   },
   "weekly_history": [
     {
@@ -369,7 +369,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-12-17",
+    "local_date": "2026-12-18",
     "sig": null
   },
   "health_reruns": {
@@ -380,30 +380,30 @@
     "zones": [
       {
         "min": 0,
-        "max": 2.542
+        "max": 2.53
       },
       {
-        "min": 2.542,
-        "max": 2.953
+        "min": 2.53,
+        "max": 2.94
       },
       {
-        "min": 2.953,
-        "max": 3.289
+        "min": 2.94,
+        "max": 3.274
       },
       {
-        "min": 3.289,
-        "max": 3.514
+        "min": 3.274,
+        "max": 3.498
       },
       {
-        "min": 3.514,
-        "max": 3.738
+        "min": 3.498,
+        "max": 3.721
       },
       {
-        "min": 3.738,
+        "min": 3.721,
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-17"
+    "updated_local_date": "2026-12-18"
   },
   "notified": {
     "checkin": "2026-12-15"
