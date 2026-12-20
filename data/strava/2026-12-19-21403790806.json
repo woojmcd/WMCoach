@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21403790806",
+  "name": "Slopes - Mammoth Mountain Ski Area",
+  "type": "Snowboard",
+  "start_local": "2026-12-19T11:02:04",
+  "local_date": "2026-12-19",
+  "duration_s": 3711,
+  "elapsed_s": 14088,
+  "distance_km": 18.15,
+  "elevation_m": 79,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": null,
+  "kcal": null,
+  "location": "Mammoth Lakes, California",
+  "source": "strava"
+}

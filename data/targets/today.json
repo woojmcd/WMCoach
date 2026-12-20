@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-19",
+  "local_date": "2026-12-20",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-19T17:09:30.156Z",
+  "generated_utc": "2026-12-20T17:09:21.356Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,7 +11,7 @@
     "travel": null
   },
   "day": {
-    "dow": 6,
+    "dow": 7,
     "name": "Open: cardio / social",
     "rest_day": true
   },
@@ -24,7 +24,7 @@
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -40,23 +40,7 @@
       "reason": "Bulk: two easy sessions a week for heart health, recovery and appetite. Their calories count in your expenditure, so the food covers them and you keep gaining.",
       "change": null
     },
-    "today": {
-      "minutes": 25,
-      "makeup": true,
-      "note": "Make-up: 1 session behind this week.",
-      "kind": "stairs",
-      "zone": 2,
-      "hr": {
-        "lo": 126,
-        "hi": 156,
-        "source": "strava"
-      },
-      "kcal": 190,
-      "optional": false,
-      "status": "todo",
-      "done_min": 0,
-      "done": []
-    },
+    "today": null,
     "extra": null,
     "hr": {
       "lo": 126,
@@ -69,8 +53,8 @@
       "to": "2026-12-20",
       "target_sessions": 2,
       "target_min": 50,
-      "done_sessions": 1,
-      "done_min": 82,
+      "done_sessions": 2,
+      "done_min": 144,
       "days": [
         2,
         4
@@ -84,18 +68,27 @@
           "avg_hr": null,
           "source": "strava",
           "id": "21392747307"
+        },
+        {
+          "local_date": "2026-12-19",
+          "minutes": 62,
+          "type": "Snowboard",
+          "name": "Slopes - Mammoth Mountain Ski Area",
+          "avg_hr": null,
+          "source": "strava",
+          "id": "21403790806"
         }
       ]
     }
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-18",
-    "label": "Fri 18 Dec",
-    "tone": "bad",
-    "headline": "Pull B wasn’t logged. Also: food wasn’t logged; no weigh-in. Good: cardio done.",
-    "focus": "Log every set today as you go: the next targets come only from the logbook.",
-    "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
+    "date": "2026-12-19",
+    "label": "Sat 19 Dec",
+    "tone": "warn",
+    "headline": "Food wasn’t logged. Also: no weigh-in. Good: cardio done.",
+    "focus": "Eat the plan and tap “On plan” before bed.",
+    "today": "Open day.",
     "points": [
       {
         "key": "recovery",
@@ -110,16 +103,10 @@
         "text": "No weigh-in (0 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
       },
       {
-        "key": "training",
-        "tone": "bad",
-        "title": "Training",
-        "text": "Pull B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
-      },
-      {
         "key": "cardio",
         "tone": "good",
         "title": "Cardio",
-        "text": "Prescribed 25 min make-up cardio: done. 82 min snowboard (Strava). Week so far: 1 of 2 sessions. 3-mile pace today: steady, 7:50–8:10/mi (about 24:00). Readiness not in yet. Baseline 8:00/mi from your last 5 3-mile runs."
+        "text": "Prescribed 25 min make-up cardio: done. 62 min snowboard (Strava). Week so far: 2 of 2 sessions. 3-mile pace today: steady, 7:50–8:10/mi (about 24:00). Readiness not in yet. Baseline 8:00/mi from your last 5 3-mile runs."
       },
       {
         "key": "food",
