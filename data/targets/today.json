@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-21",
+  "local_date": "2026-12-22",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-21T15:00:37.967Z",
+  "generated_utc": "2026-12-22T17:09:14.314Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,8 +11,8 @@
     "travel": null
   },
   "day": {
-    "dow": 1,
-    "name": "Push A",
+    "dow": 2,
+    "name": "Pull A",
     "rest_day": false
   },
   "program_week": 6,
@@ -22,75 +22,17 @@
   },
   "exercises": [
     {
-      "slot_id": "mon-rope-face-pulls",
-      "movement": "rope-face-pulls",
-      "name": "Rope Face Pulls",
-      "load": 55,
+      "slot_id": "tue-chest-supported-machine-row",
+      "movement": "chest-supported-machine-row",
+      "name": "Chest-Supported Machine Row",
+      "load": 95,
       "change": "hold",
       "calibration": false,
       "reason": "Deload: same load, half the sets, easy reps",
       "sets": [
         {
           "kind": "work",
-          "load": 55,
-          "reps_min": 15,
-          "reps_max": 15,
-          "aim": 15,
-          "rir": [
-            3,
-            3
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-single-cable-lateral-raise",
-      "movement": "single-cable-lateral-raise",
-      "name": "Single Cable Lateral Raise",
-      "load": 12.5,
-      "change": "hold",
-      "calibration": false,
-      "reason": "Deload: same load, half the sets, easy reps",
-      "sets": [
-        {
-          "kind": "work",
-          "load": 12.5,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": 12,
-          "rir": [
-            3,
-            3
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 12.5,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": 12,
-          "rir": [
-            3,
-            3
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-low-incline-db-press",
-      "movement": "low-incline-db-press",
-      "name": "Low-Incline DB Press",
-      "load": 70,
-      "change": "hold",
-      "calibration": false,
-      "reason": "Deload: same load, half the sets, easy reps",
-      "sets": [
-        {
-          "kind": "top",
-          "load": 70,
+          "load": 95,
           "reps_min": 8,
           "reps_max": 10,
           "aim": 8,
@@ -101,11 +43,11 @@
           "seconds": null
         },
         {
-          "kind": "backoff",
-          "load": 50,
-          "reps_min": 12,
-          "reps_max": 12,
-          "aim": null,
+          "kind": "work",
+          "load": 95,
+          "reps_min": 8,
+          "reps_max": 10,
+          "aim": 8,
           "rir": [
             3,
             3
@@ -115,9 +57,9 @@
       ]
     },
     {
-      "slot_id": "mon-pec-deck-flyes",
-      "movement": "pec-deck-flyes",
-      "name": "Pec Deck Flyes",
+      "slot_id": "tue-neutral-grip-pulldown",
+      "movement": "neutral-grip-pulldown",
+      "name": "Neutral-Grip Pulldown",
       "load": 130,
       "change": "hold",
       "calibration": false,
@@ -126,9 +68,9 @@
         {
           "kind": "work",
           "load": 130,
-          "reps_min": 12,
-          "reps_max": 15,
-          "aim": 12,
+          "reps_min": 8,
+          "reps_max": 10,
+          "aim": 8,
           "rir": [
             3,
             3
@@ -138,6 +80,146 @@
         {
           "kind": "work",
           "load": 130,
+          "reps_min": 8,
+          "reps_max": 10,
+          "aim": 8,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "tue-seated-db-shrugs",
+      "movement": "seated-db-shrugs",
+      "name": "Seated DB Shrugs",
+      "load": 50,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Deload: same load, half the sets, easy reps",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 50,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 50,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "tue-wide-grip-cable-rows",
+      "movement": "wide-grip-cable-rows",
+      "name": "Wide-Grip Cable Rows",
+      "load": 107.5,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Deload: same load, half the sets, easy reps",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 107.5,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 107.5,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "tue-prone-incline-y-raises",
+      "movement": "prone-incline-y-raises",
+      "name": "Prone Incline Y-Raises",
+      "load": 20,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Deload: same load, half the sets, easy reps",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 20,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 20,
+          "reps_min": 10,
+          "reps_max": 12,
+          "aim": 10,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "tue-kneeling-cable-crunches",
+      "movement": "kneeling-cable-crunches",
+      "name": "Kneeling Cable Crunches",
+      "load": 65,
+      "change": "hold",
+      "calibration": false,
+      "reason": "Deload: same load, half the sets, easy reps",
+      "sets": [
+        {
+          "kind": "work",
+          "load": 65,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 12,
+          "rir": [
+            3,
+            3
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "work",
+          "load": 65,
           "reps_min": 12,
           "reps_max": 15,
           "aim": 12,
@@ -150,20 +232,20 @@
       ]
     },
     {
-      "slot_id": "mon-seated-lateral-db-raises",
-      "movement": "seated-lateral-db-raises",
-      "name": "Seated Lateral DB Raises",
-      "load": 27.5,
+      "slot_id": "tue-reverse-pec-deck-flyes",
+      "movement": "reverse-pec-deck-flyes",
+      "name": "Reverse Pec Deck Flyes",
+      "load": 100,
       "change": "hold",
       "calibration": false,
       "reason": "Deload: same load, half the sets, easy reps",
       "sets": [
         {
           "kind": "work",
-          "load": 27.5,
-          "reps_min": 10,
-          "reps_max": 10,
-          "aim": 10,
+          "load": 100,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 12,
           "rir": [
             3,
             3
@@ -172,10 +254,10 @@
         },
         {
           "kind": "work",
-          "load": 27.5,
-          "reps_min": 10,
-          "reps_max": 10,
-          "aim": 10,
+          "load": 100,
+          "reps_min": 12,
+          "reps_max": 15,
+          "aim": 12,
           "rir": [
             3,
             3
@@ -185,159 +267,19 @@
       ]
     },
     {
-      "slot_id": "mon-standing-lateral-db-raises",
-      "movement": "standing-lateral-db-raises",
-      "name": "Standing Lateral DB Raises",
-      "load": 27.5,
-      "change": null,
-      "calibration": false,
-      "reason": "Same weight as the first exercise; beat 29 reps",
-      "sets": [
-        {
-          "kind": "amrap",
-          "load": 27.5,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 11,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "amrap",
-          "load": 27.5,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 10,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-rope-pushdowns",
-      "movement": "rope-pushdowns",
-      "name": "Rope Pushdowns",
-      "load": 50,
-      "change": "hold",
-      "calibration": false,
-      "reason": "Deload: same load, half the sets, easy reps",
-      "sets": [
-        {
-          "kind": "work",
-          "load": 50,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": 10,
-          "rir": [
-            3,
-            3
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "work",
-          "load": 50,
-          "reps_min": 10,
-          "reps_max": 12,
-          "aim": 10,
-          "rir": [
-            3,
-            3
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-straight-bar-pushdowns",
-      "movement": "straight-bar-pushdowns",
-      "name": "Straight-Bar Pushdowns",
-      "load": 50,
-      "change": null,
-      "calibration": false,
-      "reason": "Same weight as the first exercise; beat 23 reps",
-      "sets": [
-        {
-          "kind": "amrap",
-          "load": 50,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 9,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "amrap",
-          "load": 50,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 8,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-hanging-knee-raises",
-      "movement": "hanging-knee-raises",
-      "name": "Hanging Knee Raises",
-      "load": 0,
-      "change": null,
-      "calibration": false,
-      "reason": "Beat 47 total reps",
-      "sets": [
-        {
-          "kind": "amrap",
-          "load": 0,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 17,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        },
-        {
-          "kind": "amrap",
-          "load": 0,
-          "reps_min": null,
-          "reps_max": null,
-          "aim": 16,
-          "rir": [
-            2,
-            2
-          ],
-          "seconds": null
-        }
-      ]
-    },
-    {
-      "slot_id": "mon-machine-adductors",
-      "movement": "machine-adductors",
-      "name": "Machine Adductors",
+      "slot_id": "tue-reverse-cable-curls",
+      "movement": "reverse-cable-curls",
+      "name": "Reverse Cable Curls",
       "load": null,
       "change": null,
       "calibration": true,
-      "reason": "Calibration: pick a weight for 15–20 reps at RIR 3",
+      "reason": "Calibration: pick a weight for 8–10 reps at RIR 3",
       "sets": [
         {
           "kind": "work",
           "load": null,
-          "reps_min": 15,
-          "reps_max": 20,
+          "reps_min": 8,
+          "reps_max": 10,
           "aim": null,
           "rir": [
             3,
@@ -348,12 +290,47 @@
         {
           "kind": "work",
           "load": null,
-          "reps_min": 15,
-          "reps_max": 20,
+          "reps_min": 8,
+          "reps_max": 10,
           "aim": null,
           "rir": [
             3,
             3
+          ],
+          "seconds": null
+        }
+      ]
+    },
+    {
+      "slot_id": "tue-cable-bar-curls",
+      "movement": "cable-bar-curls",
+      "name": "Cable Bar Curls",
+      "load": null,
+      "change": null,
+      "calibration": false,
+      "reason": "Same weight as the first exercise, to failure",
+      "sets": [
+        {
+          "kind": "amrap",
+          "load": null,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": null,
+          "rir": [
+            2,
+            2
+          ],
+          "seconds": null
+        },
+        {
+          "kind": "amrap",
+          "load": null,
+          "reps_min": null,
+          "reps_max": null,
+          "aim": null,
+          "rir": [
+            2,
+            2
           ],
           "seconds": null
         }
@@ -363,7 +340,7 @@
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -379,7 +356,23 @@
       "reason": "Bulk: two easy sessions a week for heart health, recovery and appetite. Their calories count in your expenditure, so the food covers them and you keep gaining.",
       "change": null
     },
-    "today": null,
+    "today": {
+      "minutes": 25,
+      "makeup": false,
+      "kind": "stairs",
+      "zone": 2,
+      "hr": {
+        "lo": 126,
+        "hi": 156,
+        "source": "strava"
+      },
+      "kcal": 190,
+      "optional": false,
+      "note": null,
+      "status": "todo",
+      "done_min": 0,
+      "done": []
+    },
     "extra": null,
     "hr": {
       "lo": 126,
@@ -403,12 +396,12 @@
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-20",
-    "label": "Sun 20 Dec",
-    "tone": "warn",
-    "headline": "Food wasn’t logged. Also: no weigh-in.",
-    "focus": "Eat the plan and tap “On plan” before bed.",
-    "today": "Push A (deload): 1 to calibrate (log the weight you use).",
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec",
+    "tone": "bad",
+    "headline": "Push A wasn’t logged. Also: food wasn’t logged; no weigh-in.",
+    "focus": "Log every set today as you go: the next targets come only from the logbook.",
+    "today": "Pull A (deload): 1 to calibrate (log the weight you use). Cardio: 25 min stairs at 126–156 bpm.",
     "points": [
       {
         "key": "recovery",
@@ -421,6 +414,12 @@
         "tone": "warn",
         "title": "Weight",
         "text": "No weigh-in (0 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
+      },
+      {
+        "key": "training",
+        "tone": "bad",
+        "title": "Training",
+        "text": "Push A wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
       },
       {
         "key": "cardio",
