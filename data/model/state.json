@@ -93,19 +93,19 @@
   },
   "tdee": {
     "method": "blend",
-    "local_date": "2026-12-19",
+    "local_date": "2026-12-26",
     "trend_lb": 180.9,
     "prior_kcal": 2431,
-    "observed_kcal": 2142,
-    "weight_on_observed": 0.33,
-    "estimate_kcal": 2335,
+    "observed_kcal": 2430,
+    "weight_on_observed": 0.3,
+    "estimate_kcal": 2430,
     "base_kcal": 2389,
     "cardio_kcal": 42,
-    "weighins_in_window": 10,
-    "days_learned": 23,
-    "rate_lb_wk": 0.27,
+    "weighins_in_window": 9,
+    "days_learned": 25,
+    "rate_lb_wk": -0.43,
     "clamped": false,
-    "updated_local_date": "2026-12-19"
+    "updated_local_date": "2026-12-26"
   },
   "phase_history": [
     {
@@ -159,13 +159,9 @@
     }
   ],
   "progression": {},
-  "last_daily_run_local_date": "2026-12-25",
-  "last_weekly_run_week": "2026-12-20",
+  "last_daily_run_local_date": "2026-12-26",
+  "last_weekly_run_week": "2026-12-27",
   "readiness_history": [
-    {
-      "local_date": "2026-12-05",
-      "status": "green"
-    },
     {
       "local_date": "2026-12-06",
       "status": "green"
@@ -245,10 +241,14 @@
     {
       "local_date": "2026-12-25",
       "status": "green"
+    },
+    {
+      "local_date": "2026-12-26",
+      "status": "green"
     }
   ],
-  "health_missing_on": "2026-12-25",
-  "last_daily_run_utc": "2026-12-25T17:09:04.194Z",
+  "health_missing_on": "2026-12-26",
+  "last_daily_run_utc": "2026-12-26T17:09:10.209Z",
   "last_daily_run_tz": "America/Los_Angeles",
   "health_rerun_on": "2026-11-14",
   "hr_zones": {
@@ -274,9 +274,18 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-25"
+    "updated_local_date": "2026-12-26"
   },
   "weekly_history": [
+    {
+      "week_start": "2026-12-27",
+      "local_date": "2026-12-26",
+      "rate_pct": null,
+      "change": 0,
+      "kcal": 2215,
+      "cardio_min": 50,
+      "stopped_at": "adherence"
+    },
     {
       "week_start": "2026-12-20",
       "local_date": "2026-12-19",
@@ -378,7 +387,7 @@
     }
   ],
   "health_seen": {
-    "local_date": "2026-12-25",
+    "local_date": "2026-12-26",
     "sig": null
   },
   "health_reruns": {
@@ -412,7 +421,7 @@
         "max": -1
       }
     ],
-    "updated_local_date": "2026-12-25"
+    "updated_local_date": "2026-12-26"
   },
   "notified": {
     "checkin": "2026-12-22"
