@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "local_date": "2026-12-26",
+  "local_date": "2026-12-27",
   "tz": "America/Los_Angeles",
-  "generated_utc": "2026-12-26T17:09:10.209Z",
+  "generated_utc": "2026-12-27T12:00:22.593Z",
   "readiness": {
     "status": "green",
     "flags": [],
@@ -11,7 +11,7 @@
     "travel": null
   },
   "day": {
-    "dow": 6,
+    "dow": 7,
     "name": "Open: cardio / social",
     "rest_day": true
   },
@@ -24,7 +24,7 @@
   "addons": [],
   "cardio": {
     "schema_version": 1,
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "rx": {
       "schema_version": 1,
       "mode": "bulk",
@@ -90,11 +90,11 @@
   },
   "daily": {
     "schema_version": 1,
-    "date": "2026-12-25",
-    "label": "Fri 25 Dec",
-    "tone": "bad",
-    "headline": "Pull B wasn’t logged. Also: food wasn’t logged; no weigh-in.",
-    "focus": "Log every set today as you go: the next targets come only from the logbook.",
+    "date": "2026-12-26",
+    "label": "Sat 26 Dec",
+    "tone": "warn",
+    "headline": "Food wasn’t logged. Also: no weigh-in; the prescribed cardio was missed.",
+    "focus": "Eat the plan and tap “On plan” before bed.",
     "today": "Open day. Cardio: 25 min stairs at 126–156 bpm (make-up).",
     "points": [
       {
@@ -108,12 +108,6 @@
         "tone": "warn",
         "title": "Weight",
         "text": "No weigh-in (0 of the last 7 days). The trend needs 5+ a week: every morning, after the bathroom, before food."
-      },
-      {
-        "key": "training",
-        "tone": "bad",
-        "title": "Training",
-        "text": "Pull B wasn’t logged. If you trained, it doesn’t count until it’s in the app; if you skipped it, do it on the next free day (Log tab → Lift today instead) and it still counts for the week."
       },
       {
         "key": "cardio",
