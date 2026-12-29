@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "21504052259",
+  "name": "Evening Stair-Stepper",
+  "type": "StairStepper",
+  "start_local": "2026-12-28T19:56:56",
+  "local_date": "2026-12-28",
+  "duration_s": 27,
+  "elapsed_s": 27,
+  "distance_km": 0,
+  "elevation_m": 0,
+  "avg_hr": null,
+  "max_hr": null,
+  "hr_zones_s": null,
+  "relative_effort": null,
+  "kcal": null,
+  "location": null,
+  "source": "strava"
+}
