@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "id": "2026-12-27",
-  "week_start": "2026-12-27",
-  "week_end": "2027-01-02",
+  "id": "2027-01-03",
+  "week_start": "2027-01-03",
+  "week_end": "2027-01-09",
   "mode": "bulk",
   "plan": {
     "structure": "single",
@@ -150,14 +150,14 @@
       "F": 51.7,
       "kcal": 2215
     },
-    "id": "BULK-2026-12-27",
+    "id": "BULK-2027-01-03",
     "phase": "Bulk",
-    "start": "2026-12-27",
+    "start": "2027-01-03",
     "based_on": "CUT26-V4",
     "carb_steps": -1
   },
   "source": "routine",
-  "based_on": "2026-12-20",
+  "based_on": "2026-12-27",
   "changes": {
     "structure": null,
     "items": [],
@@ -197,8 +197,8 @@
     "reason": "Bulk: two easy sessions a week for heart health, recovery and appetite. Their calories count in your expenditure, so the food covers them and you keep gaining.",
     "change": null
   },
-  "generated_utc": "2026-12-26T17:09:10.209Z",
-  "generated_local_date": "2026-12-26",
-  "created_utc": "2026-12-26T17:09:10.209Z",
-  "updated_utc": "2026-12-26T17:09:10.209Z"
+  "generated_utc": "2027-01-02T15:00:24.455Z",
+  "generated_local_date": "2027-01-02",
+  "created_utc": "2027-01-02T15:00:24.455Z",
+  "updated_utc": "2027-01-02T15:00:24.455Z"
 }
